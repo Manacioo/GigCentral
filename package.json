@@ -1,0 +1,13 @@
+{
+  "name": "gigcentral",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GigCentral: a local and digital services matching marketplace",
+  "engines": {"node": ">=22.13.0"},
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
